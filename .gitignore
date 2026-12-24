@@ -1,1 +1,18 @@
-/target/
+# Maven build output
+target/
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+*.class
+
+# IDE / editor files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
